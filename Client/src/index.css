@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+*{
+   font-family: "Montserrat", sans-serif;
+}
+
+
+
+/* Make the calendar full width */
+.full-calendar {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: none !important;
+  background: white !important;
+  padding: 0 !important;
+}
+
+/* Increase calendar height & spacing */
+.full-calendar .react-calendar__tile {
+  height: 60px !important;
+  font-size: 1rem !important;
+}
+
+/* Larger header */
+.full-calendar .react-calendar__navigation button {
+  font-size: 1.2rem !important;
+  padding: 10px !important;
+}
+
+/* Highlight completed */
+.completed-day {
+  background-color: #facc15 !important;
+  color: #000 !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+}
